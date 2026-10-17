@@ -1,3 +1,3 @@
-I build **streaming multimodal systems**, with a focus on real-time speech/omni models, post-training, and efficient inference optimization.
+I build **streaming multimodal systems**, with a focus on real-time omni models, post-training, and efficient inference optimization.
 
 [Personal Website](https://luojiaxuan.github.io) · [Google Scholar](https://scholar.google.com/citations?user=bdstD5kAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/jiaxuanluo/) · [Email](mailto:luojiaxuan1215@gmail.com)
